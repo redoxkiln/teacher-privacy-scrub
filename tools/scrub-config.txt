@@ -1,0 +1,9 @@
+# Settings for the scrub check. Change these two lines to your own.
+#
+# author_name: the name every commit must carry. Use the name you want the
+#   public to see. Leave it empty to skip this check (not recommended).
+# readme_line: the sentence every README must open with. Leave it empty to
+#   skip this check.
+
+author_name = Andrew Irvine
+readme_line = For teachers. Personal project. Not affiliated with or endorsed by any school.

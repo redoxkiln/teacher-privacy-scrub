@@ -1,0 +1,12 @@
+# Approved exceptions for the BUILT-IN checks only (one exact phrase per line).
+# Private terms can never be allowed here: they always block.
+# Only add something after a person has confirmed it is generic and safe.
+
+# The public author of this repository (change to your own name)
+Andrew
+Irvine
+
+# Reserved example domains
+example.com
+example.org
+example.edu
