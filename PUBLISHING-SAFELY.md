@@ -88,4 +88,4 @@ repository to public.
 - No check can tell if an example is too close to a real one. Read for that yourself.
 - Follow your school's and district's rules about sharing your work.
 
-Apache License 2.0.
+Licensed under CC BY-NC-SA 4.0. See LICENSE and NOTICE.
