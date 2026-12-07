@@ -88,4 +88,4 @@ repository to public.
 - No check can tell if an example is too close to a real one. Read for that yourself.
 - Follow your school's and district's rules about sharing your work.
 
-Licensed under CC BY-NC-SA 4.0. See LICENSE and NOTICE.
+This guide is licensed under CC BY-NC-SA 4.0 (LICENSE-CC-BY-NC-SA-4.0.txt). See NOTICE for how the rest of the repository is licensed.
